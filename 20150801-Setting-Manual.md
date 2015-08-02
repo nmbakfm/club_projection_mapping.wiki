@@ -53,7 +53,7 @@ git checkout master
 git pull origin master
 ```
 
-を実行し、3を行う。
+を実行し、3を行い、もとに戻す。
 
 ## 動かし方
 

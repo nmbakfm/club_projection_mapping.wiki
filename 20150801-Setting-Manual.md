@@ -34,13 +34,25 @@ subでも同様の作業を行う。
 
 ### 4. 設定ファイルを記述
 
+#### 音反応素材に関する設定
 音反応素材に関してはsetting.xmlのmovie読み出し部分を
-```
+```xml
 <movie filename="sound_reaction.mov" endFrame="9000"></movie>
 ```
 のように`endFrame`属性を定義。
 `endFrame`は実際にフレーム数です。
 30fps程度で動くので、`30*[秒数]`の値を入力します。
+
+#### Weddingの映像に関する設定
+Birthdayと同階層に以下のように`weddingMovies`を記述
+```xml
+<birthdayMovies>
+  <movie filename="BD_1.mov"></movie>
+</birthdayMovies>
+<weddingMovies>
+  <movie filename="WD_1.mov"></movie>
+</weddingMovies>
+```
 
 ### 4. テスト
 
